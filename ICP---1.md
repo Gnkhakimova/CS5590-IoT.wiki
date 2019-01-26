@@ -19,4 +19,8 @@ Purpose of this ICP was to design and program the circuit:
 6. Press the button to start process. 
 
 ### Source Code 
-1. 
+1. Initialized input and outputs  
+2. When button is not pressed
+3. Set LED Green ON, Red Off, White Off
+4. Button Pressed
+5. Set Green On, Red On, White off + delay + Green On, Red Off, White On - this part of the code in Loop mode
