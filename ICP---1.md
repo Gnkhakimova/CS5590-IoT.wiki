@@ -2,7 +2,8 @@
 ## Blink LEDs
 [ICP-1 - Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-1/ICP-1.ino)  
 [ICP-1 - Bonus - Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-1-Bonus/ICP-1-Bonus.ino)  
-
+[Video - ICP - 1](https://www.youtube.com/watch?v=gDPKqqIxit0&feature=youtu.be)  
+[Video - ICP - 1 - Bonus](https://www.youtube.com/watch?v=xWcW2-jb7yE&feature=youtu.be)
 ### Objective
 Purpose of this ICP was to design and program the circuit:
 * Three LEDs
