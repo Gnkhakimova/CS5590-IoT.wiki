@@ -1,0 +1,20 @@
+# ICP - 1
+## Blink LEDs
+
+### Objective
+Purpose of this ICP was to design and program the circuit:
+* Three LEDs
+* Green LED always ON
+* Button press
+* Other two LEDs blink
+
+### Steps
+1. Installed Arduino IDE. 
+2. Design circuit by given diagram.
+3. Run source code and upload it to Arduino device.
+4. Modify source code to match ICP requirements. 
+5. Upload code to Arduino chip. 
+6. Press the button to start process. 
+
+### Source Code 
+1. 
