@@ -1,6 +1,6 @@
 ### ICP 2 - Heartbeat monitor
 [Video Link](https://youtu.be/M0gufBNDQhQ)
-
+[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-2/ICP2/ICP2.ino)
 ### Guideline
 ### ICE Part 1
 * Create a heartbeat module
@@ -32,4 +32,15 @@ When there is no finger on the pulse sensor the reading should be reset to zero.
 1. ICP Submission is in pairs of two students.
 2. Once completed, must be presented to TA or Instructor before the completion of the class.
 3. Submission after class is considered as late submission. (Check the late submission policy in the syllabus)4.Record a video of your working project with brief explanation.
-4. ICP Code with brief explanation and recorded video should be pushed to GitHub for evaluation of the grade. 
+4. ICP Code with brief explanation and recorded video should be pushed to GitHub for evaluation of the grade.   
+
+### ICP 2 Completion  
+## Steps  
+# Part 1  
+Design circuit to display heartbeat monitor on LCD device. Uploaded code to Arduiono and was able to see BMP change.
+# Part 2  
+Connected to the cloud ThinkSpeak and uploaded data to cloud which gets displayed in chart also information is displayed on Android phone.   
+# Part 3  
+Added LED lights to change color by rate. If above 100 RED ON, if below 80 BLUE ON, if between 100 and 80 GREEN ON.   
+# Bonus   
+Partially completed buttons for turning off, on and resetting LCD. 
