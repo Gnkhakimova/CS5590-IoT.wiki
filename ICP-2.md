@@ -35,7 +35,11 @@ When there is no finger on the pulse sensor the reading should be reset to zero.
 4. ICP Code with brief explanation and recorded video should be pushed to GitHub for evaluation of the grade.   
 
 ### ICP 2 Completion  
-## Steps  
+## Introduction  
+Heartbeat monitor is used when someone is sick, increasing age, down feelings and if unusual things happening in body. 
+## Objectives
+The purpose of this ICP was to create heartbeat monitor which will display heartbeat on LCD, transfer data to the cloud and depending on heartbeat rate LEDs will blink. 
+## Approaches/Methods
 # Part 1  
 Design circuit to display heartbeat monitor on LCD device. Uploaded code to Arduiono and was able to see BMP change.
 # Part 2  
@@ -44,3 +48,11 @@ Connected to the cloud ThinkSpeak and uploaded data to cloud which gets displaye
 Added LED lights to change color by rate. If above 100 RED ON, if below 80 BLUE ON, if between 100 and 80 GREEN ON.   
 # Bonus   
 Partially completed buttons for turning off, on and resetting LCD. 
+## Workflow  
+* Design circuit
+* Upload code  
+* Display heartbeat rate on LCD  
+* Transfer data to cloud
+* Display chart on Android device
+* Make LEDs blink depending on rate  
+* Connect buttons to turn on, off and reset LCD.  
