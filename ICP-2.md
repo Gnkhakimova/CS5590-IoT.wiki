@@ -1,4 +1,6 @@
 ### ICP 2 - Heartbeat monitor
+[Video Link](https://youtu.be/M0gufBNDQhQ)
+
 ### Guideline
 ### ICE Part 1
 * Create a heartbeat module
