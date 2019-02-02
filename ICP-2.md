@@ -1,7 +1,7 @@
 ### ICP 2 - Heartbeat monitor
-[Video Link](https://youtu.be/M0gufBNDQhQ)
-[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-2/ICP2/ICP2.ino)
-### Guideline
+[Video Link](https://youtu.be/M0gufBNDQhQ)  
+[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-2/ICP2/ICP2.ino)  
+### Guidelines
 ### ICE Part 1
 * Create a heartbeat module
 * Which can display heartbeats on LCD
