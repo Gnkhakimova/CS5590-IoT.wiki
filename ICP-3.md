@@ -1,4 +1,4 @@
-# ICP 3 - Weather Station
+# ICP 3 - Weather Station + Bonus
 
 [Video Link](https://www.youtube.com/watch?v=1En6tVrXtIQ&list=PLzEqQ3Qx_92L3Dcn86M6WZ48oEXtxhx5R&index=1)  
 [Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-3/ICP_3/ICP_3.ino)
