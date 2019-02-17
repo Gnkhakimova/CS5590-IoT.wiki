@@ -1,6 +1,6 @@
 # ICP 4    
 [Video](https://www.youtube.com/watch?v=Lt1ZecQARAE&t=37s)  
-[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/ICPs/ICP-4) 
+[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-4/Flow.txt) 
 ## Introduction 
 Node Red is UI tool which is used to write Internet of Things applications. It is very easy to use and user friendly since developer need to concentrate on logical flow instead of technical part of application. Node - Red has "Nodes" which represents different functions, if user wants to add more complex logic it can be extended using JavaScript.  A lot of major companies also prefer to use Node-Red which does not require to write code.   
 ## Objectives   
