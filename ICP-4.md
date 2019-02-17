@@ -52,6 +52,9 @@ Function Node to get weather description
 Twitter Node  
 ![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-4/Screenshots/Tweet1.JPG?raw=true)  
 ![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-4/Screenshots/tweet2.JPG?raw=true)    
-## Parameters    
+## Parameters     
+In order to complete in class project, I had to install Node.js, Node-Red, OpenWeatherMap Node, create account in OpenWeatherMap and obtain keys, create account in Twitter Developer and create application to get access tokens and keys.   
 ## Evaluation/Discussion  
-## Conclusion     
+I had to go over lecture in order to understand how Node Red works, since I did not have any previous experience in using Node-Red. Also searched for little example how different functions can be implemented using Node Red tool, watched few videos regarding posting a tweet on Twitter account. Lectures helped me to understand basic operations and how to design a flow in order to complete a task. Did not have a change to discuss it in class. Had to complete work individually.   
+## Conclusion  
+It was very interesting to create application using Node-Red tool which was very easy to understand and follow, ad to read little bit more about functionality of different Nodes. Successfully completer in class project by getting data from OpenWeatherMap and displaying it in three different places - Debug Console, Dashboard UI and Twitter. In future thinking to add more functionalities, such as sending email with weather update or integrate with other social networks.       
