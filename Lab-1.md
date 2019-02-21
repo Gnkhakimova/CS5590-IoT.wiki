@@ -1,17 +1,27 @@
 Welcome to the Lab-1 wiki!
 
 ### Introduction
-We are creating a team class project (Lab 1). The project is based on smart IOT system that we will use to monitor and display the weather system and human pulse beats. The materials that we will use to complete this task are; we will be using a Temperature Sensor, Light Sensor, UV Sensor, Barometer Sensor, Dust Sensor, Pulse Sensor, Safe Sensor, and lastly on/off button. Along with the sensors, we used Arduino to program our sensor and transfer the sensor's data to ThingSpeak and transfer our data from ThingSpeak to Adafruit for visualization.
+We are creating a team class project (Lab 1). The project is based on smart IOT system that we will use to monitor and display the weather system and human pulse beats. The materials that we will use to complete this task are; we will be using a Temperature Sensor, Light Sensor, UV Sensor, Barometer Sensor, Dust Sensor, Pulse Sensor, Safe Sensor, and lastly on/off button. Along with the sensors, we used Arduino to program our sensor and transfer the sensor's data to ThingSpeak  and transfer our data from ThingSpeak to Adafruit for visualization.
 
 ###  Objectives
 The objective for this team project (Lab 1) is to integrate all the materials component into a working system. We will provide a visualization on Adafruit IO and LCD monitor, so the users can view the incoming data at real time. The data will include the temperature, humidity, dust, light, ultra violet ray and pulses. All the data will be coming from our sensors.
 
 ### Approach/Method
-The approach we used to accomplish this given task (Lab 1) were: testing each of our sensor individually to ensure the component is properly functional. First, we started with the Temperature Sensor. We assembled the Temperature Sensor hardware together with the given power supply. We then code in Arduino and connected to WiFi, so we could transfer data in real time to both the LCD and ThingSpeak and display them to the user. Following the Temperature Sensor, we assembled the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, and Pulse Sensor. Then, We incorporated the Safe Sensor and An on/off button.  
+The approach we used to accomplish this given task (Lab 1) were: testing each of our sensor individually to ensure the component is properly functional. First, we started with the Temperature Sensor. We assembled the Temperature Sensor hardware together with the given power supply. We then code in Arduino and connected to WiFi, so we could transfer data in real time to both the LCD and ThingSpeak and display them to the user. Following the Temperature Sensor, we assembled the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, and Pulse Sensor. Then, We incorporated the Safe Sensor and An on/off button. We created endpoint in NodeJS to get data from ThingSpeak and push to Adafruit IO. 
 
 ### Workflow
-We adjust each component sensor separately until it is fully functional and complete before we moved onto the next component. First we assemble the Temperature Sensor: connecting the sensor hardware and Arduino to the power supply. Afterward we began our coding to activate the Temperature Sensor, once the sensor is fully activated we display the result on the LCD and transfer real time data of the temperature to ThingSpeak. The following process we took after the Temperature Sensor were, assembling the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Safe Sensor, and on/off button.
+We adjust each component sensor separately until it is fully functional and complete before we moved onto the next component. First we assemble the Temperature Sensor: connecting the sensor hardware and Arduino to the power supply. Afterward we began our coding to activate the Temperature Sensor, once the sensor is fully activated we display the result on the LCD and transfer real time data of the temperature to ThingSpeak and then to Adafruit IO. The following process we took after the Temperature Sensor were, assembling the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Safe Sensor, and on/off button.
 
+### Steps  
+1. First we configured circuit and connected all sensors, buttons, LEDs and LCD screen by going over diagram instructions.  
+2. For the codding part we started by receiving value from all sensors and displaying to on LED screen. Connected LEDs and Buttons.      
+3. After receiving all values we pushed data to ThingSpeak.
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/Thinkspeak.JPG?raw=true)
+4. We created endpoint using NodeJS to get data from ThinkSpeak and display it in Adafriut IO.      
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/Dashboard.JPG?raw=true)   
+Below are values that we passed to Adafruit:  
+ ![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/heartbeat.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/temperature.JPG?raw=true)  
 ### Circuit Diagram
 **Temperature sensor**    
 <a href="http://tinypic.com?ref=2q1x83b" target="_blank"><img src="http://i65.tinypic.com/2q1x83b.jpg" border="0" alt="Image and video hosting by TinyPic"></a>   
@@ -30,12 +40,14 @@ This circuit diagram is how we connect our hardware component for our Dust senso
 This circuit diagram is how we connect our hardware component for our Light Sensor to detect the surrounding brightness. First connected the Light Sensor to the power sources and Arduino. 
 
 **Pulse Sensor**
-<a href="http://tinypic.com?ref=9fr5lk" target="_blank"><img src="http://i65.tinypic.com/9fr5lk.png" border="0" alt="Image and video hosting by TinyPic"></a>
-This circuit diagram is how we connect our hardware component for our Pulse Sensor which is used to detect the user pulse beat. First we connected the Pulse Sensor to the power sources and Arduino.
+<a href="http://tinypic.com?ref=9fr5lk" target="_blank"><img src="http://i65.tinypic.com/9fr5lk.png" border="0" alt="Image and video hosting by TinyPic"></a>  
+This circuit diagram is how we connect our hardware component for our Pulse Sensor which is used to detect the user pulse beat. First we connected the Pulse Sensor to the power sources and Arduino.  
 
-**Safe Sensor**
-<a href="http://tinypic.com?ref=a3leo3" target="_blank"><img src="http://i63.tinypic.com/a3leo3.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-<a href="http://tinypic.com?ref=1626wix" target="_blank"><img src="http://i63.tinypic.com/1626wix.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+**Safe Sensor**   
+Two LEDs will warn user if sensors go to danger zone - Green light is for normal values and Red light for warning values. We also display text on LCD to inform user if there are any warnings.   
+<a href="http://tinypic.com?ref=a3leo3" target="_blank"><img src="http://i63.tinypic.com/a3leo3.jpg" border="0" alt="Image and video hosting by TinyPic"></a>  
+Here is our Arduiono UNO and how we wired all components.   
+<a href="http://tinypic.com?ref=1626wix" target="_blank"><img src="http://i63.tinypic.com/1626wix.jpg" border="0" alt="Image and video hosting by TinyPic"></a>    
 This circuit diagram is how we connect our hardware component for our Safe Sensor which is used show an alert. Red color LED will blink when danger is occurring and green color LED will blink when safe.
 
 ### Parameter 
