@@ -50,6 +50,13 @@ Here is our Arduiono UNO and how we wired all components.
 <a href="http://tinypic.com?ref=1626wix" target="_blank"><img src="http://i63.tinypic.com/1626wix.jpg" border="0" alt="Image and video hosting by TinyPic"></a>    
 This circuit diagram is how we connect our hardware component for our Safe Sensor which is used show an alert. Red color LED will blink when danger is occurring and green color LED will blink when safe.
 
+### Code  
+Node JS:    
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/NodeJS1.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/Nodejs2.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/NodeJs3.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-1/Screenshots/NodeJs4.JPG?raw=true)  
+
 ### Parameter 
 In our team class project (Lab 1) we had to include the parameter ThingSpeak to allow us to transmit data from our sensors to ThingSpeak Cloud, so we could have real time visualization of the data. We also included internet WiFi and Adafruit parameter in our program to allow the connection of our data to be transmitted to ThingSpeak cloud services and visual output data in Arduino respectively. The other parameter we had to include were the Temperature Sensor, Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Pulse Sensor, Safe Sensor, and an on/off button.
 
