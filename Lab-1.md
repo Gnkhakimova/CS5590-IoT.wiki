@@ -1,5 +1,6 @@
 # Weather Station  
 [Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/Labs/LAB-1/Source%20Code)  
+[Video ](https://www.youtube.com/watch?v=y_TuVFwQ6WI&list=PLzEqQ3Qx_92JVtn-llHPITBbcmTdGSC67)  
 
 ### Introduction
 We are creating a team class project (Lab 1). The project is based on smart IOT system that we will use to monitor and display the weather system and human pulse beats. The materials that we will use to complete this task are; we will be using a Temperature Sensor, Light Sensor, UV Sensor, Barometer Sensor, Dust Sensor, Pulse Sensor, Safe Sensor, and lastly on/off button. Along with the sensors, we used Arduino to program our sensor and transfer the sensor's data to ThingSpeak  and transfer our data from ThingSpeak to Adafruit for visualization.
