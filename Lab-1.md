@@ -1,4 +1,5 @@
-Welcome to the Lab-1 wiki!
+# Weather Station  
+[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/Labs/LAB-1/Source%20Code)  
 
 ### Introduction
 We are creating a team class project (Lab 1). The project is based on smart IOT system that we will use to monitor and display the weather system and human pulse beats. The materials that we will use to complete this task are; we will be using a Temperature Sensor, Light Sensor, UV Sensor, Barometer Sensor, Dust Sensor, Pulse Sensor, Safe Sensor, and lastly on/off button. Along with the sensors, we used Arduino to program our sensor and transfer the sensor's data to ThingSpeak  and transfer our data from ThingSpeak to Adafruit for visualization.
@@ -61,4 +62,10 @@ Node JS:
 In our team class project (Lab 1) we had to include the parameter ThingSpeak to allow us to transmit data from our sensors to ThingSpeak Cloud, so we could have real time visualization of the data. We also included internet WiFi and Adafruit parameter in our program to allow the connection of our data to be transmitted to ThingSpeak cloud services and visual output data in Arduino respectively. The other parameter we had to include were the Temperature Sensor, Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Pulse Sensor, Safe Sensor, and an on/off button.
 
 ### Conclusion
-Conclusion for this team class project (Lab 1). As a team we were able to integrate all the sensors component and display the following data to the LCD monitor. The temperature, atmospheric pressure, humidity, dust measurement, light, ultra violet ray, and a safe alert message. We are able to reset our LCD by pressing the button. We transfer our data from ThingSpeak to Adafruit using Node.js to show visualization. 
+Conclusion for this team class project (Lab 1). As a team we were able to integrate all the sensors component and display the following data to the LCD monitor. The temperature, atmospheric pressure, humidity, dust measurement, light, ultra violet ray, and a safe alert message. We are able to reset our LCD by pressing the button. We transfer our data from ThingSpeak to Adafruit using Node.js to show visualization.   
+
+### Contribution  
+1. Chukka,Murali Krishna Sai - 33% - worked on all parts
+2. Ly,Sang Minh - 33 % - worked on all parts
+3. Gulnoza Khakimova - 33% - worked on all parts  
+We wanted to understand each part of the Lab that is why we worked together on each component. 
