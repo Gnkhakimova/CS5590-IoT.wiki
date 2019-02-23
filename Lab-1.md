@@ -1,8 +1,8 @@
 # Weather Station    
 Team 3:  
-Chukka,Murali Krishna Sai - ID 2  
-Ly,Sang Minh - ID 5  
-Gulnoza Khakimova - ID 3   
+Chukka,Murali Krishna Sai - ID 2 - [Wiki page](https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab1)    
+Ly,Sang Minh - ID 5 - [Wiki page](https://github.com/Sang-Ly/Lab-1/wiki/Lab-1)  
+Gulnoza Khakimova - ID 3     
 
 [Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/Labs/LAB-1/Source%20Code)  
 [Video ](https://www.youtube.com/watch?v=y_TuVFwQ6WI&list=PLzEqQ3Qx_92JVtn-llHPITBbcmTdGSC67)  
@@ -71,7 +71,7 @@ In our team class project (Lab 1) we had to include the parameter ThingSpeak to 
 Conclusion for this team class project (Lab 1). As a team we were able to integrate all the sensors component and display the following data to the LCD monitor. The temperature, atmospheric pressure, humidity, dust measurement, light, ultra violet ray, and a safe alert message. We are able to reset our LCD by pressing the button. We transfer our data from ThingSpeak to Adafruit using Node.js to show visualization.   
 
 ### Contribution  
-1. Chukka,Murali Krishna Sai - 33% - worked on all parts
-2. Ly,Sang Minh - 33 % - worked on all parts
-3. Gulnoza Khakimova - 33% - worked on all parts  
+1. Chukka,Murali Krishna Sai - 33% - designed circuit, added code to read and display data on LCD and ThingSpeak, configured buttons, LEDs.
+2. Ly,Sang Minh - 33 % - designed circuit, added code to read and display data on LCD and ThingSpeak, configured buttons, LEDs.
+3. Gulnoza Khakimova - 33% - created server and endpoint using Node.js to read data from ThinkSpeak and pushes it to Adafruit IO by making API calls, created dashboards in Adafruit IO.  
 We wanted to understand each part of the Lab that is why we worked together on each component. 
