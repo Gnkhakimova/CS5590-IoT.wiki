@@ -6,7 +6,21 @@ Node-Red is easy to use flow-based UI tool IoT development. Instead of focusing 
 Purpose of this project was to create meaningful flow by using following Nodes: Switch, Change, Range, RBE, MQTT, Web Socket, HTTP request/response, File, Twitter, Weather API and etc. First we had to implement each node individually and then connect them into one flow. I decided to create a flow which will read data form Open Weather API - perform different operations on response, such as changing values and storing them in WebSocket and in MQTT. At the end results will be displayed in three websites(weather,icp5 and UI) and in console.
 ## Approach/Method   
 First we started by implementing each Node individually and tried to understand how each component work, so we created 8 different small flows which would perform different operation based on Node. After that I had to think about final flow idea and decided to impalement weather web site. We had to read and do some research on each Node in order to fully understand it, so we could try different combinations other then the open which were given in class. Created web site using bootstrap so it will have user friendly UI, I also decided to display other values from each Node in dashboard (UI) and in debug console. At the end final message will be displayed on my Twitter account.     
-### Steps   
+
+## Flow Diagram  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%201.JPG?raw=true)    
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%202.JPG?raw=true)   
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%203.JPG?raw=true)  
+## Outputs    
+Web site weather were current weather is displayed.  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/web%20weather.JPG?raw=true)   
+Dashboard UI   
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/dashboard.JPG?raw=true)  
+File Web site  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/file%20web.JPG?raw=true)   
+Twitter  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/twitter.JPG?raw=true) 
+## Workflow    
 1. Created a flow using Switch Node, by defining two cases. 
 2. Created a flow using Change Node, changing weather description based on temperature.   
 ![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/steps%201.JPG?raw=true)  
@@ -27,18 +41,8 @@ First we started by implementing each Node individually and tried to understand 
 13. Displaying result in Dashboards.  
 14. Displaying result in ICP 5 site by changing image.   
 15. Displaying result in Debug Console.  
-
-## Flow Diagram  
-![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%201.JPG?raw=true)    
-![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%202.JPG?raw=true)   
-![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%203.JPG?raw=true)  
-## Outputs    
-Web site weather were current weather is displayed.  
-![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/web%20weather.JPG?raw=true)   
-Dashboard UI   
-![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/dashboard.JPG?raw=true)  
-File Web site  
-![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/file%20web.JPG?raw=true)  
-## Workflow  
-## Parameters     
-## Conclusion  
+  
+## Parameters   
+For this in class project I used Node-Red, bootstraps, Switch node, Change node, Range node, Http Request node, MQTT node, WebSocket node, Twitter node, Weather API node, RBE node and different helper functions.       
+## Conclusion   
+Successfully competed ICP# 5 by learning new features of Node Red and discovered new nodes and how they can be connected with each other.For future works will go over new feather of node red and will try to discover new nodes.
