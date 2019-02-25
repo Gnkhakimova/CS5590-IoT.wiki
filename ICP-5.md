@@ -32,7 +32,13 @@ First we started by implementing each Node individually and tried to understand 
 ![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%201.JPG?raw=true)    
 ![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%202.JPG?raw=true)   
 ![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/flow%203.JPG?raw=true)  
-## Outputs  
+## Outputs    
+Web site weather were current weather is displayed.  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/web%20weather.JPG?raw=true)   
+Dashboard UI   
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/dashboard.JPG?raw=true)  
+File Web site  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-5/Screenshots/file%20web.JPG?raw=true)  
 ## Workflow  
 ## Parameters     
 ## Conclusion  
