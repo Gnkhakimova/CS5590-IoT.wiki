@@ -1,4 +1,6 @@
-# ICP 6
+# ICP 6  
+[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/ICPs/ICP-6/Source%20Code)  
+[Video Link](https://youtu.be/A7y-DCSBqic)  
 
 ### Introduction
 Creating an in class project using Node Red and Arduino to display the LED lights. Turning on each light in sequence of each other just like a traffic light. The LED lights were provided to us along with the Arduino board.  
@@ -10,10 +12,12 @@ The Approach we took to complete this task (in class project 6) were following t
 ### Workflow
 We created and tested a in class demo that was given to us by our teacher before we started the integration. We made sure that we are able to integrate our Node Red with Arduino before we tested and transmit signal to the LED lights. After the successful demo testing and integration we begin to install all three lights. Afterward, we created a flow which would send signal to the LED lights.  
 
-### Circuit Diagram
+### Circuit Diagram  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-6/Screenshots/diagram%201.JPG?raw=true)  
 <a href="http://tinypic.com?ref=2qbsysg" target="_blank"><img src="http://i64.tinypic.com/2qbsysg.png" border="0" alt="Image and video hosting by TinyPic"></a>
 We used this circuit diagram to connect our LED lights. Using this diagram we were able to connect the LED lights with the power sources and the Arduino. From there we are able to transmit light signal from our Node Red to the LED lights.
- 
+### Flow  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-6/Screenshots/flow.JPG?raw=true)   
 ### Parameter
 In our in class project we had to install and include the dashboard for Node Red. And we include the installation of the Arduino in Node Red, so that we can send the signal from our flow to the LED lights.
 
