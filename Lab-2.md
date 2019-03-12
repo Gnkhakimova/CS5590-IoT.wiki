@@ -7,13 +7,13 @@ Create an in class project (Lab 2) to transfer temperature and light sensors dat
 ### Objectives
 The objective of this in class project (Lab 2) is to integrate Arduino and Node Red together. We used Node Red to post our data to a graph interface and posted the data from our two sensors onto Twitter (our social media).
 
-###Approach/Method
+###Approach/Method  
 The approach that we followed to complete our Lab 2 task were to integrate one of our sensor with Arudino. Afterward, we transfer the data we get from Arudino onto Node Red. On Node Red we created a Serial In Node, because it will provide us with the connection of our Arudino and Node Red via the plug in port. We then created a connection with two functions one for the get input and one to split the data. Splitting the data, one for Light and one for Temperature for the debug message. This will allow us to debug the flow in case of failure. We created an RBE which allow us to monitor the changes for our Light sensor data which is connected to the graph UI for user. The other connection is connected with the temperature graph UI. 
 
-###Workflow
+###Workflow  
 For our Lab 2 project we integrate each component separately before we merge them together. This allow us to debug any issue before merging because debugging one item is more manageable than trying to figure multiple issue. For our first component, which was the light sensor. We connect the light sensor with our Arudino board and Arudino program. From there we transfer the data from our light sensor onto Node Red. And on Node Red we were able to display a visualization to the user. When we were satisfy with the result from our light sensor. We moved onto integrating the temperature sensor. We used the same approach as we did with our light sensor. First we connected the barometer with our Arduino and from the Arduino we transfer our temperature data to Node Red and from there we created a visualization displaying the temperature and temperature changes to the user.
 
-###Circuit Diagram
+###Circuit Diagram    
 **Barometer sensor**  
 <a href="http://tinypic.com?ref=68vhc4" target="_blank"><img src="http://i68.tinypic.com/68vhc4.png" border="0" alt="Image and video hosting by TinyPic"></a>  
 This circuit diagram is how we connect our hardware component for our barometer sensor to measure atmospheric pressure. We first connected the barometer to the power sources and Arduino.    
