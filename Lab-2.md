@@ -1,5 +1,6 @@
 # Lab 2  
-[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/Labs/LAB-2/Source%20Code)    
+[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/Labs/LAB-2/Source%20Code)   
+[Video Link](https://youtu.be/kd8VSwbmLV8)     
 
 ### Introduction
 Create an in class project (Lab 2) to transfer temperature and light sensors data to a social media and create a graph to display the data. Using the barometer to display the temperature and using light sensor to display the light. With the provided sensors we are able to activate the sensor via Arduino. And using Node Red to get the data from Arduino to post to social media and created a graph to display to the user.
