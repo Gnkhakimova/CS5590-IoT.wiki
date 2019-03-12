@@ -1,6 +1,10 @@
 # Lab 2  
 [Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/Labs/LAB-2/Source%20Code)   
-[Video Link](https://youtu.be/kd8VSwbmLV8)     
+[Video Link](https://youtu.be/kd8VSwbmLV8)      
+
+**Team members**  
+Ly,Sang Minh - [Wiki Page](https://github.com/Sang-Ly/Lab-2/wiki/Lab-2)   
+Chukka,Murali Krishna Sai - [https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab2](Wiki Page)
 
 ### Introduction
 Create an in class project (Lab 2) to transfer temperature and light sensors data to a social media and create a graph to display the data. Using the barometer to display the temperature and using light sensor to display the light. With the provided sensors we are able to activate the sensor via Arduino. And using Node Red to get the data from Arduino to post to social media and created a graph to display to the user.
@@ -45,8 +49,8 @@ For this in class project (Lab 2) we had to include the visualization from Node 
 Conclusion for our team class project (Lab 2). As a team we were able to integrate all the components together, both the barometer and light sensor. Along with Node Red and Arduino, where we used to get the data from our sensors and transmit our data onto Node Red. From Node Red we used the data to create a visualization and post to Twitter.   
    
 ### Contribution  
-1. Sang Minh Ly - 33% - configured circuit diagram, implemented Node-Red
-2. Murali Krishna Sai Chukka - 33% - implemented Node-Red and Arduino
-3. Gulnoza Khakimova - 33% - implemented Node-Red and Arduino
+1. Sang Minh Ly - ID 5 - 33% - configured circuit diagram, implemented Node-Red
+2. Murali Krishna Sai Chukka - ID 2 - 33% - implemented Node-Red and Arduino
+3. Gulnoza Khakimova - ID 3 - 33% - implemented Node-Red and Arduino
 
 
