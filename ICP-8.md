@@ -2,9 +2,9 @@
 ### Video
 https://www.youtube.com/watch?v=zP7u014-yQU&feature=youtu.be
 ### Source Code Arduino
-https://github.com/Sang-Ly/ICP-8/blob/master/ICP%208%20-%20Arduino
+https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-8/Source%20Code/ICP_8/ICP_8.ino  
 ### Python
-https://github.com/Sang-Ly/ICP-8/blob/master/ICP%208%20-%20Python
+https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-8/Source%20Code/ICP%208.txt  
 
 ### Introduction
 Create an in class project (ICP 8) to transfer a message from Python saying "Hello from Arduino" whenever a LED light blink. Using one LED light and connected into our Raspberry Pie along with our Power source and Arduino. Also had to reconfigured the Raspberry Pie to enable both I2C and Serial which will allow the access of the LED light to be control by the Raspberry Pie.
