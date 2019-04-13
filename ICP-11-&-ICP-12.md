@@ -23,14 +23,14 @@ The approach we used to complete both portion of this in class project is first 
 ### Workflow
 The workflow of the first portion of the in class project were straight forward. We started assembling the Motion Sensor and LED lights and activate them with Arudino code. Follow that, we used MIT App Inventor to allow us to transmit data from Arduino to our mobile phone. For the second portion of the in class project, we used a similar method of the previous assignment to connect our Heartbeat Sensor and LED lights. We used Arudino code to activate our sensor and lights.
 
-MIT APP INVENTOR
-<a href="http://tinypic.com?ref=34ffrkj" target="_blank"><img src="http://i64.tinypic.com/34ffrkj.png" border="0" alt="Image and video hosting by TinyPic"></a>
+MIT APP INVENTOR  
+<a href="http://tinypic.com?ref=34ffrkj" target="_blank"><img src="http://i64.tinypic.com/34ffrkj.png" border="0" alt="Image and video hosting by TinyPic"></a>  
 
-MOBILE PHONE
-<a href="http://tinypic.com?ref=viof37" target="_blank"><img src="http://i63.tinypic.com/viof37.png" border="0" alt="Image and video hosting by TinyPic"></a>
+MOBILE PHONE  
+<a href="http://tinypic.com?ref=viof37" target="_blank"><img src="http://i63.tinypic.com/viof37.png" border="0" alt="Image and video hosting by TinyPic"></a>  
 
-HEARTBEAT 
-<a href="http://tinypic.com?ref=10p0nk6" target="_blank"><img src="http://i66.tinypic.com/10p0nk6.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+HEARTBEAT   
+<a href="http://tinypic.com?ref=10p0nk6" target="_blank"><img src="http://i66.tinypic.com/10p0nk6.jpg" border="0" alt="Image and video hosting by TinyPic"></a>  
 
 ### Circuit Diagram
 Circuit Diagram for Motion Detector
