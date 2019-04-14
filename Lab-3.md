@@ -3,12 +3,12 @@ https://www.youtube.com/watch?v=ZC8c77nUO6s&feature=youtu.be
 
 ### Gulnoza Khakimova - ID 3 -- [WIKI](https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-3)  
 ### Sang Minh Ly - ID 5 -- [WIKI](https://github.com/Sang-Ly/Lab-3/wiki/Lab-3)
-### Murali Krishna Sai Chukka - ID 2 --   
+### Murali Krishna Sai Chukka - ID 2 -- [WIKI](https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab3)    
 ## Sources Code    
 
 [Arduino Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/LAB_1/LAB_1.ino)  
 [MIT App Inventor Source Code](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/Lab3.aia)  
-
+[APK File](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/Lab3%20(4).apk)  
 ### Introduction
 
 Create an in class project (Lab 3) that integrate the following parts any sensor (Light), WiFi sensor, Arduino, MIT App Inventor, and visualization on mobile phone using Thingspeak. Using the Light Sensor to display the light data in a form of a graph to the user over WiFi connection. Also, allow the user to be able to turn on and off the data transferring from the Light Sensor.
@@ -40,11 +40,11 @@ This is our MIT App Inventor flow chart that we used.
 
 ### Parameter
 
-The parameter we used to complete this Lab 2 assignment consist of the following WiFi Sensor, so that we can connect our mobile device over wireless connection. The next parameter is Light Sensor, which is used to generate light data and we collect those data using Arduino. The next parameter is Thingspeak, we used Thingspeak to display the collected data into a visual graph and from there we transfer the graph to the mobile device for the user.
+The parameter we used to complete this Lab 3 assignment consist of the following WiFi Sensor, so that we can connect our mobile device over wireless connection. The next parameter is Light Sensor, which is used to generate light data and we collect those data using Arduino. The next parameter is Thingspeak, we used Thingspeak to display the collected data into a visual graph and from there we transfer the graph to the mobile device for the user.
 
 ### Conclusion
 
-Conclusion for our class project (Lab 2) we were successfully able to complete the assigned task. As a team we integrated multiple components together to create a functional use case application. Our application allow the user to receive light data with a click of a button, and the user can stop receiving data with a simple click of a button as well. The data that the user will see are in a graphical form.
+Conclusion for our class project (Lab 3) we were successfully able to complete the assigned task. As a team we integrated multiple components together to create a functional use case application. Our application allow the user to receive light data with a click of a button, and the user can stop receiving data with a simple click of a button as well. The data that the user will see are in a graphical form.
 
 ### Contribution 
 1. Sang Minh Ly - Configured circuit diagram and helped with Arduino
