@@ -1,9 +1,12 @@
 ### Video
 https://www.youtube.com/watch?v=ZC8c77nUO6s&feature=youtu.be
 
-### Sources Code
-### Gulnoza Khakimova - ID 3 -- WIKI
-https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/LAB_1/LAB_1.ino
+### Gulnoza Khakimova - ID 3 -- WIKI  
+### Sang Minh Ly - ID 5 -- [WIKI](https://github.com/Sang-Ly/Lab-3/wiki/Lab-3)
+### Murali Krishna Sai Chukka - ID 2 --   
+## Sources Code    
+
+https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/LAB_1/LAB_1.ino  
 https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/Lab3.aia  
 
 ### Introduction
