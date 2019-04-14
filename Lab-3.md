@@ -2,9 +2,9 @@
 https://www.youtube.com/watch?v=ZC8c77nUO6s&feature=youtu.be
 
 ### Sources Code
-### Sang Ly - ID 5 -- WIKI
-https://github.com/Sang-Ly/Lab-3/blob/master/LAB_3.ino
-https://github.com/Sang-Ly/Lab-3/blob/master/Lab3.aia
+### Gulnoza Khakimova - ID 3 -- WIKI
+https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/LAB_1/LAB_1.ino
+https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Labs/LAB-3/Source%20Code/Lab3.aia  
 
 ### Introduction
 
