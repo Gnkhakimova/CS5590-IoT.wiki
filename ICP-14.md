@@ -3,7 +3,7 @@
 https://www.youtube.com/watch?v=Ri9Zmi8Qu6E&feature=youtu.be
 
 ### Sources Code
-https://github.com/Sang-Ly/ICP-14/tree/master/ICP%2014%20Sources%20code
+https://github.com/Gnkhakimova/CS5590-IoT/tree/master/ICPs/ICP-14/Source%20Code/ICP%2014
 
 ### Introduction
 
@@ -19,8 +19,10 @@ The approach our team took before we started on our in class project were to get
 
 ### Workflow
 
-The workflow of our in class project (ICP 14) were straight forward. First, we started slow and gave simple command to the actual robot, such as, tell him to say "hello", walk forward, sit down, etc. Once we manage how to handle him, we started working on coding in the retrieving a json data. We then break the data down and send the temperature data only to him so he can verbally speak.
-
+The workflow of our in class project (ICP 14) were straight forward. First, we started slow and gave simple command to the actual robot, such as, tell him to say "hello", walk forward, sit down, etc. Once we manage how to handle him, we started working on coding in the retrieving a json data. We then break the data down and send the temperature data only to him so he can verbally speak.  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-14/Screenshots/1.JPG?raw=true)  
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-14/Screenshots/2.JPG?raw=true)  
+  
 ### Circuit Diagram
 
 ![](https://github.com/Sang-Ly/ICP-14/blob/master/1.JPG)
