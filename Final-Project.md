@@ -1,6 +1,8 @@
 # Final Project  
 ### Video
-https://www.youtube.com/watch?v=zg8SglUInyY&feature=youtu.be
+https://www.youtube.com/watch?v=zg8SglUInyY&feature=youtu.be  
+### Presentation  
+https://github.com/Gnkhakimova/CS5590-IoT/blob/master/Project/Project%20WALL-E.pptx  
 
 ### Sources Code Sang Ly (5)
 https://github.com/Sang-Ly/IoT-Final-Project/tree/master/Sources%20Code  
